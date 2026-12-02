@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Fest 2026</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f2f5ff;
+            color: #222;
+            text-align center;
+        }
+
+        header {
+            background-color: #243b80;
+            color: white;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: #172554;
+            padding: 12px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+        }
+
+        section {
+            padding: 20px;
+            margin: 15px;
+            background-color: white;
+            border-radius: 10px;
+        }
+
+        img {
+            width: 80%;
+            max- width: 500px;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        video {
+            width: 80%;
+            max- width: 500px;
+        }
+
+        footer {
+            background-color: #243b80;
+            color: white;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Campus Fest 2026</h1>
+        <p>Celebrate Talent, Creativity and Friendship! </ p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#audio">Audio</a>
+        <a href="#video">Video</a>
+    </nav>
+
+    <section id="about">
+        <h2>About the Event</h2>
+        <p>
+            Campus Fest is a celebration of student talent,
+            music, dance, art and technology.
+        </p>
+        <p><b>Date:</b> 15 November 2026</p>
+        <p><b>Venue:</b> College Auditorium</p>
+    </section>
+
+    <section id="gallery">
+        <h2>Event Gallery</h2>
+        <img src="event.jpg"
+
+             alt="Students participating in a college event">
+
+        <p>Memories from our college celebrations. </p>
+
+    </section>
+
+    <section id="audio">
+
+        <h2>Event Audio</h2>
+
+        <p>Listen to the event music. </p>
+
+        <audio controls>
+
+            <source src="music.mp3" type="audio/mpeg">
+
+            Your browser does not support audio.
+
+        </audio>
+    </section>
+
+    <section id="video">
+
+        <h2>Event Video</h2>
+
+        <video controls>
+
+            <source src="event.mp4" type="video/mp4">
+            Your browser does not support video.
+
+        </video>
+    </section>
+
+    <footer>
+
+        <p>Contact: events@college.edu</p>
+        <p>&copy; 2026 Campus Fest</p>
+
+    </footer>
+
+</body>
+</html>
+
