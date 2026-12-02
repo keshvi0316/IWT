@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Explore college courses, eligibility,
+          subjects, and career opportunities.">
+
+    <meta name="keywords"
+          content="college courses, computer science,
+          undergraduate programs">
+
+    <meta name="author"
+          content="College Course Portal">
+
+    <title>College Courses | Academic Programs</title>
+
+    <link rel="icon"
+          href="favicon.png"
+          type="image/png">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f2f5f9;
+            color: #222222;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #17365d;
+            color: white;
+            text-align center;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: #244a75;
+            padding: 12px;
+            text-align center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+        }
+
+        main {
+            max - width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        section {
+            background-color: white;
+            margin-bottom: 20px;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #17365d;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>College Course Information</h1>
+    <p>Explore Academic Programs and Career Opportunities</p>
+</header>
+
+<nav aria-label="Main navigation">
+    <a href="#courses">Courses</a>
+    <a href="#eligibility">Eligibility</a>
+    <a href="#subjects">Subjects</a>
+    <a href="#careers">Careers</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<main>
+
+    <section id="courses">
+        <h2>Available Courses</h2>
+
+        <article>
+            <h3>B.Tech Computer Science</h3>
+
+            <p>
+                This undergraduate program introduces students
+                to programming, computing, algorithms,
+                and software development.
+            </p>
+
+            <p><strong>Duration:</strong> 4 years</p>
+        </article>
+
+        <article>
+            <h3>Bachelor of Computer Applications</h3>
+
+            <p>
+                This program introduces students to computer
+                applications, programming, databases,
+                and web technologies.
+            </p>
+
+            <p><strong>Duration:</strong> Typically 3–4 years,
+            depending on the program structure. </p>
+        </article>
+    </section>
+
+    <section id="eligibility">
+        <h2>Eligibility</h2>
+
+        <p>
+            Eligibility requirements depend on the course
+            and institution. Students should check the
+            official admission guidelines before applying.
+        </p>
+    </section>
+
+    <section id="subjects">
+        <h2>Important Subjects</h2>
+
+        <ul>
+            <li>Programming Fundamentals</li>
+            <li>Data Structures and Algorithms</li>
+            <li>Database Management Systems</li>
+            <li>Web Technologies</li>
+            <li>Computer Networks</li>
+        </ul>
+    </section>
+
+    <section id="careers">
+        <h2>Career Opportunities</h2>
+
+        <p>
+            Students may explore different career paths
+            depending on their skills, interests,
+            qualifications, and experience.
+        </p>
+
+        <ul>
+            <li>Software Developer</li>
+            <li>Web Developer</li>
+            <li>Database Administrator</li>
+            <li>System Analyst</li>
+            <li>Cybersecurity Analyst</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Admission Information</h2>
+
+        <p>
+            Contact the college admission office
+            for course details and application procedures.
+        </p>
+
+        <p>
+            <a href="https://www.chitkara.edu.in/">
+                Visit the Chitkara University Website
+            </a>
+        </p>
+    </section>
+
+    <aside>
+        <h2>Student Tip</h2>
+
+        <p>
+            Review the official course curriculum,
+            eligibility criteria, and admission deadlines
+            before choosing a program.
+        </p>
+    </aside>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 College Course Information Portal</p>
+    <p>Designed for educational purposes. </p>
+</footer>
+
+</body>
+</html>
+article {
+    border-left: 4px solid #244a75;
+    padding: 12px 18px;
+    margin: 15px 0;
+    background-color: #f8fafc;
+}
+
+aside {
+    max - width: 960px;
+    margin: 20px auto;
+    padding: 18px;
+    background-color: #e0eaf5;
+    border-radius: 8px;
+}
+
+a {
+    color: #174f86;
+}
+
+nav a {
+    color: white;
+}
+
+nav a: hover {
+    text-decoration: underline;
+}
+
+footer {
+    background-color: #17365d;
+    color: white;
+    text-align center;
+    padding: 15px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline - block;
+        margin: 6px;
+    }
+
+    main {
+        padding: 12px;
+    }
+}
+   
