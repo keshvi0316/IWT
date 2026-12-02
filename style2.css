@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Course Information Portal</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f7fb;
+            color: #222;
+        }
+
+        header {
+            background-color: #17365d;
+            color: white;
+            text-align center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: 333;
+            padding: 12px;
+            text-align center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        section {
+            background-color: white;
+            padding: 15px;
+            margin-top: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align left;
+        }
+
+        th {
+            background-color: d9eaf7;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Course Information Portal</h1>
+    <p>Explore Courses and Subjects</p>
+</header>
+
+<nav>
+    <a href="#about”>About</a>
+    <a href="#courses”>Courses</a>
+    <a href= “subjects”>Subjects</a>
+    <a href= “resources”>Resources</a>
+</nav>
+<section id="about">
+    <h2>About the Portal</h2>
+
+    <p>
+        This webpage provides information about
+        courses, subjects, and educational resources
+        for students.
+    </p>
+
+    <p>
+        Students can explore different courses
+        and learn about the subjects included
+        in each category.
+    </p>
+</section>
+
+<section id="courses">
+    <h2>Courses Offered</h2>
+
+    <ul>
+        <li>Computer Science Engineering</li>
+        <li>Information Technology</li>
+        <li>Artificial Intelligence</li>
+        <li>Cyber Security</li>
+    </ul>
+
+    <h3>Admission Process</h3>
+
+    <ol>
+        <li>Choose a suitable course. </li>
+        <li>Check the eligibility requirements. </li>
+        <li>Complete the application process. </li>
+        <li>Follow the admission instructions. </li>
+    </ol>
+</section>
+<section id="subjects">
+    <h2>Subjects in Computer Science</h2>
+
+    <ol>
+        <li>Programming
+            <ul>
+                <li>C Programming</li>
+                <li>Java Programming</li>
+            </ul>
+        </li>
+
+        <li>Web Technologies
+            <ul>
+                <li>HTML5</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+        </li>
+
+        <li>Computer Fundamentals
+            <ul>
+                <li>Operating Systems</li>
+                <li>Computer Networks</li>
+            </ul>
+        </li>
+    </ol>
+
+    <h2>Course Details</h2>
+
+    <table>
+        <caption>Course Information</caption>
+
+        <tr>
+            <th>Course</th>
+            <th>Duration</th>
+            <th>Mode</th>
+        </tr>
+
+        <tr>
+            <td>B.E. CSE</td>
+            <td>4 Years</td>
+            <td>Regular</td>
+        </tr>
+
+        <tr>
+            <td>B.E. IT</td>
+            <td>4 Years</td>
+            <td>Regular</td>
+        </tr>
+
+        <tr>
+            <td>Cyber Security</td>
+            <td>As per program</td>
+            <td>Specialization</td>
+        </tr>
+    </table>
+</section>
+<section id="resources">
+    <h2>Learning Resources</h2>
+
+    <p>
+        Learn HTML from
+        <a href="https://www.w3schools.com/html/">
+            W3Schools HTML Tutorial
+        </a>.
+    </p>
+
+    <p>
+        Read the official HTML documentation at
+        <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
+            MDN Web Docs
+        </a>.
+    </p>
+
+    <h3>Useful Topics</h3>
+
+    <ul>
+        <li>
+            <a href="https://www.w3schools.com/html/">
+                HTML Tutorials
+            </a>
+        </li>
+
+        <li>
+            <a href="https://www.w3schools.com/css/">
+                CSS Tutorials
+            </a>
+        </li>
+    </ul>
+</section>
+
+<footer>
+    <p>Course Information Portal</p>
+    <p>&copy; 2026 All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
