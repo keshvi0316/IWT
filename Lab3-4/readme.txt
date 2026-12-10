@@ -1,0 +1,1 @@
+This experiment helped in understanding the fundamental structure of an HTML5 document and the use of common HTML elements. It also demonstrated how to organize webpage content and create hyperlinks for navigation between resources. 
