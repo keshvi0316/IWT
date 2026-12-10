@@ -1,0 +1,1 @@
+This experiment demonstrated how semantic HTML5 elements help organize webpage content into meaningful sections. It also provided practical knowledge of creating navigation links and applying basic CSS styling to develop a structured department webpage. 
