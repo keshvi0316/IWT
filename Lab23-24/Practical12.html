@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Student Profile</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+  <style>
+    /* Universal Selector */
+
+* {
+    box-sizing: border-box;
+}
+
+/* Element Selector */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2ff;
+    margin: 0;
+    color: #333;
+}
+
+/* Element Selector */
+
+header {
+    background-color: #243b80;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Class Selector */
+
+.profile {
+    background-color: white;
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* ID Selector */
+
+#profile {
+    border: 3px solid #243b80;
+}
+
+/* Class Selector */
+
+.student-name {
+    color: green;
+    font-weight: bold;
+}
+
+/* Combined Selector */
+
+.profile h2 {
+    color: #243b80;
+    border-bottom: 2px solid #243b80;
+    padding-bottom: 8px;
+}
+
+/* Group Selector */
+
+h1, h2, p {
+    line-height: 1.6;
+}
+    /* Attribute Selector */
+
+input[type="email"] {
+    border: 2px solid blue;
+    background-color: #f1f5ff;
+}
+
+/* Attribute Selector */
+
+input[placeholder] {
+    padding: 10px;
+    width: 100%;
+    margin-bottom: 12px;
+}
+
+/* Child Selector */
+
+.profile > h2 {
+    text-transform: uppercase;
+}
+
+/* Descendant Selector */
+
+.profile p {
+    font-size: 16px;
+}
+
+/* Button Styling */
+
+button {
+    background-color: #243b80;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Footer Styling */
+
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Inheritance Demonstration */
+
+main {
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+  </style>
+
+    <header>
+        <h1>Student Profile</h1>
+        <p>Welcome to My Personal Profile</p>
+    </header>
+
+    <main>
+
+        <section class="profile" id="profile">
+
+            <h2>Personal Information</h2>
+
+            <p class="student-name">
+                Name: Rahul Sharma
+            </p>
+
+            <p>
+                Roll Number: 101
+            </p>
+
+            <p>
+                Course: B.Tech Computer Science
+            </p>
+
+            <p>
+                Semester: First Semester
+            </p>
+
+        </section>
+                <section class="profile" id="academic">
+
+            <h2>Academic Details</h2>
+
+            <p>
+                College: ABC Institute of Technology
+            </p>
+
+            <p>
+                Department: Computer Science
+            </p>
+
+            <p>
+                Academic Year: 2026-2027
+            </p>
+
+        </section>
+
+        <section class="profile" id="skills">
+
+            <h2>My Skills</h2>
+
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>C Programming</li>
+                <li>Problem Solving</li>
+            </ul>
+
+        </section>
+
+        <section class="profile" id="contact">
+
+            <h2>Contact Information</h2>
+
+            <p>
+                Email:
+                <a href="mailto:rahul@example.com">
+                    rahul@example.com
+                </a>
+            </p>
+
+            <p>
+                Phone: 9876543210
+            </p>
+
+        </section>
+                <section class="profile" id="message">
+
+            <h2>Contact Form</h2>
+
+            <form>
+
+                <label for="name">
+                    Your Name:
+                </label>
+
+                <input type="text"
+                       id="name"
+                       placeholder="Enter your name">
+
+                <label for="email">
+                    Your Email:
+                </label>
+
+                <input type="email"
+                       id="email"
+                       placeholder="Enter your email">
+
+                <label for="course">
+                    Your Course:
+                </label>
+
+                <input type="text"
+                       id="course"
+                       placeholder="Enter your course">
+
+                <button type="submit">
+                    Submit
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Student Profile. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
