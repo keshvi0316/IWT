@@ -1,0 +1,1 @@
+This experiment helped in understanding different CSS selectors and how they are used to style HTML elements. It also explained how CSS specificity determines the priority of styles and how inheritance passes certain properties from parent elements to child elements.
