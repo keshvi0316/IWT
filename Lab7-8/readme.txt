@@ -1,1 +1,1 @@
-This experiment demonstrated how HTML elements can organize course information into structured lists and tables. It also provided practical knowledge of creating hyperlinks and navigation links to improve webpage usability.
+This experiment demonstrated how HTML5 elements can be used to organize and present academic information. It provided practical knowledge of creating different types of lists, displaying information in tables, and connecting webpages and external resources using hyperlinks.
