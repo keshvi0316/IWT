@@ -1,0 +1,1 @@
+This experiment demonstrated how HTML5 multimedia elements can be used to create an interactive college event webpage. It provided practical knowledge of embedding images, audio recordings, and videos, along with applying CSS for improved presentation.
