@@ -128,6 +128,287 @@ main {
     font-family: Arial, sans-serif;
     color: #333;
 }
+      /* 1. Universal Selector */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+/* 2. Body Styling */
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #e0e7ff, #f5eaff);
+    color: #333;
+    line-height: 1.7;
+    padding: 20px;
+}
+
+/* 3. Header Styling */
+
+header {
+    background: linear-gradient(135deg, #1e3a8a, #7c3aed);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+    border-radius: 18px;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 20px rgba(30, 58, 138, 0.25);
+}
+
+header h1 {
+    font-size: 38px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 17px;
+    color: #e0e7ff;
+    letter-spacing: 1px;
+}
+
+/* 4. Main Section */
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+/* 5. Class Selector */
+
+.profile {
+    background: white;
+    width: 90%;
+    margin: 25px auto;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.10);
+    border-left: 6px solid #6366f1;
+}
+
+/* Card Hover Effect */
+
+.profile:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(79, 70, 229, 0.18);
+}
+
+/* 6. ID Selector */
+
+#profile {
+    border: 2px solid #6366f1;
+    border-left: 7px solid #4338ca;
+}
+
+/* 7. Different ID Styling */
+
+#academic {
+    border-left-color: #0891b2;
+}
+
+#skills {
+    border-left-color: #16a34a;
+}
+
+#contact {
+    border-left-color: #ea580c;
+}
+
+#message {
+    border-left-color: #9333ea;
+}
+
+/* 8. Combined Selector */
+
+.profile h2 {
+    color: #3730a3;
+    font-size: 23px;
+    margin-bottom: 18px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e0e7ff;
+}
+
+/* 9. Element Selector */
+
+p {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+/* 10. Class Selector */
+
+.student-name {
+    color: #4338ca;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+/* 11. Child Selector */
+
+.profile > h2 {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* 12. Descendant Selector */
+
+.profile p {
+    color: #475569;
+}
+
+/* 13. Group Selector */
+
+h1, h2, p {
+    line-height: 1.6;
+}
+
+/* 14. Skills List Styling */
+
+ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+li {
+    background: #eef2ff;
+    color: #3730a3;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    border: 1px solid #c7d2fe;
+}
+
+li:hover {
+    background: #4338ca;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* 15. Link Styling */
+
+a {
+    color: #4f46e5;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #9333ea;
+    text-decoration: underline;
+}
+
+/* 16. Form Styling */
+
+form {
+    margin-top: 15px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    color: #334155;
+    margin: 12px 0 5px;
+}
+
+/* 17. Attribute Selector */
+
+input[placeholder] {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    background-color: #f8fafc;
+}
+
+/* 18. Email Attribute Selector */
+
+input[type="email"] {
+    border: 2px solid #818cf8;
+}
+
+/* 19. Input Focus Effect */
+
+input:focus {
+    border-color: #4f46e5;
+    background-color: white;
+    box-shadow: 0 0 8px rgba(79, 70, 229, 0.25);
+}
+
+/* 20. Button Styling */
+
+button {
+    background: linear-gradient(135deg, #4338ca, #7c3aed);
+    color: white;
+    padding: 13px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* Button Hover Effect */
+
+button:hover {
+    background: linear-gradient(135deg, #312e81, #6d28d9);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(79, 70, 229, 0.3);
+}
+
+/* 21. Footer Styling */
+
+footer {
+    background: #1e1b4b;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 35px;
+    border-radius: 12px;
+    font-size: 14px;
+}
+
+/* 22. Responsive Design */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    .profile {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .profile h2 {
+        font-size: 19px;
+    }
+
+    ul {
+        flex-direction: column;
+    }
+
+    li {
+        text-align: center;
+    }
+}
   </style>
 
     <header>
