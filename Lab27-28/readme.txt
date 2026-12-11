@@ -1,0 +1,1 @@
+This experiment helped in understanding CSS Flexbox and its role in creating responsive webpage layouts. It demonstrated how Flexbox properties can arrange food cards, control spacing and alignment, and adjust layouts according to different screen sizes.
