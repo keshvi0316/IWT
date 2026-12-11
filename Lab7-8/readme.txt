@@ -1,0 +1,1 @@
+This experiment demonstrated how HTML elements can organize course information into structured lists and tables. It also provided practical knowledge of creating hyperlinks and navigation links to improve webpage usability.
