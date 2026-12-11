@@ -1,0 +1,1 @@
+This experiment helped in understanding the CSS box model and its importance in webpage designing. It also demonstrated how margins, padding, borders, backgrounds, width, height and box-sizing can be used to create attractive and properly structured product and service cards.
