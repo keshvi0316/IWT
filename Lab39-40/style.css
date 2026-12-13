@@ -1,0 +1,543 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    background: #f8fbfa;
+    color: #243c3a;
+}
+
+/* Navbar */
+.custom-navbar {
+    background: #173e3a;
+    padding: 17px 0;
+}
+
+.navbar-brand {
+    font-size: 29px;
+    font-weight: 900;
+    color: #ffffff;
+    letter-spacing: -1px;
+}
+
+.navbar-brand span {
+    color: #ff927d;
+}
+
+.navbar-brand:hover {
+    color: white;
+}
+
+.nav-link {
+    color: #d8e9e5 !important;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0 9px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #ff927d !important;
+}
+
+.navbar-toggler {
+    border-color: #ffffff;
+}
+
+.navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+.admission-btn {
+    background: #ff927d;
+    color: #173e3a;
+    border-radius: 5px;
+    font-weight: 800;
+    padding: 10px 22px;
+    margin-left: 15px;
+}
+
+.admission-btn:hover {
+    background: #ffffff;
+    color: #173e3a;
+}
+
+/* Hero Section */
+.hero-section {
+    background: #e9f3ee;
+    padding: 100px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-label {
+    display: inline-block;
+    background: #d0e6dc;
+    color: #247064;
+    padding: 9px 15px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 900;
+    border-radius: 3px;
+    margin-bottom: 22px;
+}
+
+.hero-section h1 {
+    font-size: clamp(40px, 5vw, 65px);
+    line-height: 1.12;
+    font-weight: 900;
+    color: #173e3a;
+    max-width: 650px;
+}
+
+.hero-section h1 span {
+    color: #e87964;
+    display: block;
+}
+
+.hero-section p {
+    color: #627975;
+    line-height: 1.9;
+    max-width: 540px;
+    margin: 25px 0;
+}
+
+.primary-btn {
+    background: #e87964;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 4px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background: #bd5c4b;
+    color: white;
+    transform: translateY(-3px);
+}
+
+.secondary-btn {
+    color: #247064;
+    border: 2px solid #247064;
+    padding: 11px 24px;
+    border-radius: 4px;
+    font-weight: 700;
+    margin-left: 8px;
+}
+
+.secondary-btn:hover {
+    background: #247064;
+    color: white;
+}
+
+.hero-image {
+    position: relative;
+    padding: 12px;
+    background: white;
+    transform: rotate(2deg);
+    box-shadow: 15px 15px 0 #b7d5c8;
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+}
+
+/* Common Heading */
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-heading span {
+    color: #e87964;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.section-heading h2 {
+    color: #173e3a;
+    font-size: 38px;
+    font-weight: 900;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: #778c87;
+    max-width: 620px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+/* About Section */
+.about-section {
+    padding: 100px 0;
+    background: #ffffff;
+}
+
+.about-image {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 3px;
+    box-shadow: 15px 15px 0 #d7e9e0;
+}
+
+.about-section h3 {
+    color: #173e3a;
+    font-size: 29px;
+    font-weight: 900;
+    margin-bottom: 18px;
+}
+
+.about-section .row p {
+    color: #71827e;
+    line-height: 1.9;
+}
+
+.about-list {
+    list-style: none;
+    padding: 0;
+    margin: 22px 0;
+}
+
+.about-list li {
+    padding: 9px 0;
+    color: #3c635b;
+    font-weight: 600;
+}
+
+.about-list li::before {
+    content: "✓";
+    color: #e87964;
+    font-weight: 900;
+    margin-right: 12px;
+}
+
+/* Courses Section */
+.courses-section {
+    padding: 100px 0;
+    background: #f1f7f3;
+}
+
+.course-card {
+    background: white;
+    padding: 32px;
+    height: 100%;
+    border-radius: 5px;
+    border-bottom: 4px solid #80b6a0;
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(23, 62, 58, 0.10);
+    border-bottom-color: #e87964;
+}
+
+.course-icon {
+    background: #e6f1eb;
+    color: #247064;
+    height: 65px;
+    width: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 31px;
+    margin-bottom: 23px;
+    border-radius: 50%;
+}
+
+.course-card h3 {
+    color: #173e3a;
+    font-size: 21px;
+    font-weight: 800;
+}
+
+.course-card p {
+    color: #758681;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 15px 0 20px;
+}
+
+.course-card a {
+    text-decoration: none;
+    color: #e87964;
+    font-weight: 800;
+    font-size: 14px;
+}
+
+.course-card a:hover {
+    color: #173e3a;
+}
+
+/* Facilities Section */
+.facilities-section {
+    padding: 100px 0;
+    background: #ffffff;
+}
+
+.facility-box {
+    text-align: center;
+    padding: 35px 25px;
+    background: #f4f8f5;
+    height: 100%;
+    border: 1px solid #e2eee6;
+    transition: 0.3s;
+}
+
+.facility-box:hover {
+    background: #173e3a;
+    color: white;
+    transform: scale(1.03);
+}
+
+.facility-box div {
+    font-size: 45px;
+    margin-bottom: 18px;
+}
+
+.facility-box h3 {
+    font-size: 21px;
+    font-weight: 800;
+    color: #247064;
+}
+
+.facility-box p {
+    color: #778c87;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-top: 12px;
+}
+
+.facility-box:hover h3,
+.facility-box:hover p {
+    color: white;
+}
+
+/* Admission Banner */
+.admission-section {
+    padding: 80px 0;
+    background: #e87964;
+    text-align: center;
+}
+
+.admission-content span {
+    color: #ffe2d9;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 900;
+}
+
+.admission-content h2 {
+    color: white;
+    font-size: 42px;
+    font-weight: 900;
+    margin: 15px 0;
+}
+
+.admission-content p {
+    color: #fff0ec;
+    margin-bottom: 28px;
+}
+
+.admission-white-btn {
+    background: white;
+    color: #bd5c4b;
+    padding: 13px 26px;
+    border-radius: 4px;
+    font-weight: 800;
+}
+
+.admission-white-btn:hover {
+    background: #173e3a;
+    color: white;
+}
+
+/* Contact Section */
+.contact-section {
+    padding: 100px 0;
+    background: #f8fbfa;
+}
+
+.contact-info {
+    height: 100%;
+    padding: 40px 30px;
+    background: #173e3a;
+    color: white;
+}
+
+.contact-info h3 {
+    font-size: 28px;
+    font-weight: 900;
+    margin-bottom: 30px;
+}
+
+.contact-info p {
+    color: #d5e7df;
+    margin: 22px 0;
+    font-size: 14px;
+}
+
+.contact-info .contact-note {
+    border-top: 1px solid #52766e;
+    padding-top: 22px;
+    line-height: 1.8;
+}
+
+.contact-form {
+    background: white;
+    padding: 35px;
+    height: 100%;
+    border: 1px solid #e2eee6;
+}
+
+.form-label {
+    color: #31564f;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.form-control {
+    padding: 13px;
+    border: 1px solid #dce9e1;
+    border-radius: 3px;
+    background: #fbfdfb;
+}
+
+.form-control:focus {
+    border-color: #e87964;
+    box-shadow: 0 0 0 3px rgba(232, 121, 100, 0.12);
+}
+
+.submit-btn {
+    background: #173e3a;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 3px;
+    font-weight: 800;
+    margin-top: 8px;
+}
+
+.submit-btn:hover {
+    background: #e87964;
+    color: white;
+}
+
+/* Footer */
+.footer {
+    background: #102e2b;
+    text-align: center;
+    color: white;
+    padding: 45px 0 20px;
+}
+
+.footer h3 {
+    font-size: 27px;
+    font-weight: 900;
+}
+
+.footer p {
+    color: #b7cec5;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+.footer-links {
+    margin: 25px 0;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #d5e7df;
+    margin: 0 12px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #ff927d;
+}
+
+.footer hr {
+    border-color: #55746c;
+}
+
+.footer .copyright {
+    font-size: 12px;
+}
+
+/* Responsive Design */
+@media (max-width: 991px) {
+
+    .hero-section {
+        text-align: center;
+        padding: 75px 0;
+    }
+
+    .hero-section h1,
+    .hero-section p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-image {
+        margin-top: 50px;
+    }
+
+    .navbar-nav {
+        padding: 15px 0;
+    }
+
+    .admission-btn {
+        display: inline-block;
+        margin-left: 0;
+        margin-bottom: 10px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .hero-section h1 {
+        font-size: 39px;
+    }
+
+    .hero-section .btn {
+        display: block;
+        margin: 12px 0;
+    }
+
+    .section-heading h2 {
+        font-size: 29px;
+    }
+
+    .about-image {
+        height: 260px;
+    }
+
+    .admission-content h2 {
+        font-size: 31px;
+    }
+
+    .contact-form {
+        padding: 23px 18px;
+    }
+
+    .footer-links a {
+        display: inline-block;
+        margin: 8px;
+    }
+}
