@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusConnect | Student Portal</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">CampusConnect</a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#navbarMenu"
+            aria-controls="navbarMenu" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                <li class="nav-item">
+                    <a class="nav-link active" href="#home">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#courses">My Courses</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#announcements">Announcements</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+                <li class="nav-item ms-lg-3">
+                    <a href="#profile" class="btn profile-btn">My Profile</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero-section" id="home">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-7">
+                <p class="welcome-tag">YOUR ACADEMIC SPACE</p>
+                <h1>Welcome to Your <span>Student Portal</span></h1>
+                <p class="hero-text">
+                    Manage your courses, explore academic updates,
+                    and stay connected with your college community.
+                </p>
+                <a href="#courses" class="btn main-btn">Explore Courses</a>
+                <a href="#announcements" class="btn outline-btn">View Updates</a>
+            </div>
+
+            <div class="col-lg-5 text-center">
+                <div class="hero-illustration">
+                    <div class="illustration-icon">🎓</div>
+                    <h3>Learn. Grow. Achieve.</h3>
+                    <p>Your journey towards success starts here.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Dashboard Statistics -->
+<section class="stats-section">
+    <div class="container">
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="stat-card">
+                    <div class="stat-icon">📚</div>
+                    <h2>06</h2>
+                    <p>Enrolled Courses</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="stat-card">
+                    <div class="stat-icon">📝</div>
+                    <h2>04</h2>
+                    <p>Pending Assignments</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="stat-card">
+                    <div class="stat-icon">🏆</div>
+                    <h2>92%</h2>
+                    <p>Attendance</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Courses Section -->
+<section class="courses-section" id="courses">
+    <div class="container">
+
+        <div class="section-heading">
+            <p>ACADEMIC LEARNING</p>
+            <h2>My Courses</h2>
+            <span>Explore your subjects and learning materials.</span>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-lg-4 col-md-6">
+                <div class="course-card">
+                    <div class="course-icon purple">💻</div>
+                    <h4>Programming in C</h4>
+                    <p>Learn programming concepts, logic building and problem-solving.</p>
+                    <div class="course-footer">
+                        <span>12 Lessons</span>
+                        <a href="#">View Course →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="course-card">
+                    <div class="course-icon pink">🌐</div>
+                    <h4>Web Development</h4>
+                    <p>Explore HTML, CSS and modern website design techniques.</p>
+                    <div class="course-footer">
+                        <span>15 Lessons</span>
+                        <a href="#">View Course →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="course-card">
+                    <div class="course-icon orange">📊</div>
+                    <h4>Mathematics</h4>
+                    <p>Understand mathematical concepts and analytical methods.</p>
+                    <div class="course-footer">
+                        <span>10 Lessons</span>
+                        <a href="#">View Course →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="course-card">
+                    <div class="course-icon blue">⚙️</div>
+                    <h4>Engineering Physics</h4>
+                    <p>Study fundamental principles of physics and applications.</p>
+                    <div class="course-footer">
+                        <span>08 Lessons</span>
+                        <a href="#">View Course →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="course-card">
+                    <div class="course-icon green">🔬</div>
+                    <h4>Basic Electronics</h4>
+                    <p>Discover electronic components, circuits and systems.</p>
+                    <div class="course-footer">
+                        <span>11 Lessons</span>
+                        <a href="#">View Course →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="course-card">
+                    <div class="course-icon yellow">📖</div>
+                    <h4>Communication Skills</h4>
+                    <p>Improve professional communication and presentation skills.</p>
+                    <div class="course-footer">
+                        <span>09 Lessons</span>
+                        <a href="#">View Course →</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Announcements -->
+<section class="announcement-section" id="announcements">
+    <div class="container">
+
+        <div class="section-heading">
+            <p>STAY INFORMED</p>
+            <h2>Latest Announcements</h2>
+            <span>Important updates and notices from your college.</span>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="announcement-card">
+                    <span class="notice-label">EXAMINATION</span>
+                    <h4>Mid-Term Examination</h4>
+                    <p>Mid-term examination schedules will be announced soon.</p>
+                    <small>Academic Notice</small>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="announcement-card">
+                    <span class="notice-label pink-label">EVENT</span>
+                    <h4>Annual College Fest</h4>
+                    <p>Students can register for upcoming cultural and technical events.</p>
+                    <small>College Activities</small>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="announcement-card">
+                    <span class="notice-label orange-label">ASSIGNMENT</span>
+                    <h4>Assignment Submission</h4>
+                    <p>Submit all pending assignments before the announced deadline.</p>
+                    <small>Faculty Notice</small>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Student Profile and Form -->
+<section class="profile-section" id="profile">
+    <div class="container">
+        <div class="row g-4 align-items-stretch">
+
+            <div class="col-lg-5">
+                <div class="student-profile">
+                    <div class="profile-avatar">👩🏻‍🎓</div>
+                    <h3>Student Profile</h3>
+                    <p class="profile-subtitle">Your academic information</p>
+
+                    <div class="profile-detail">
+                        <span>Student Name</span>
+                        <strong>Student Name</strong>
+                    </div>
+
+                    <div class="profile-detail">
+                        <span>Roll Number</span>
+                        <strong>0000000000</strong>
+                    </div>
+
+                    <div class="profile-detail">
+                        <span>Department</span>
+                        <strong>Computer Science</strong>
+                    </div>
+
+                    <div class="profile-detail">
+                        <span>Semester</span>
+                        <strong>First Semester</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="contact-form">
+                    <p class="form-tag">GET IN TOUCH</p>
+                    <h2>Contact Administration</h2>
+                    <p>Have a question? Send your message using the form below.</p>
+
+                    <form action="#" method="post">
+                        <div class="row g-3">
+
+                            <div class="col-md-6">
+                                <label class="form-label">Full Name</label>
+                                <input type="text" class="form-control"
+                                    placeholder="Enter your name">
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label">Email Address</label>
+                                <input type="email" class="form-control"
+                                    placeholder="Enter your email">
+                            </div>
+
+                            <div class="col-12">
+                                <label class="form-label">Subject</label>
+                                <select class="form-select">
+                                    <option selected>Select a subject</option>
+                                    <option>Academic Query</option>
+                                    <option>Examination Query</option>
+                                    <option>Fee Related Query</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+
+                            <div class="col-12">
+                                <label class="form-label">Your Message</label>
+                                <textarea class="form-control" rows="4"
+                                    placeholder="Write your message here..."></textarea>
+                            </div>
+
+                            <div class="col-12">
+                                <button type="submit" class="btn submit-btn">
+                                    Submit Message
+                                </button>
+                            </div>
+
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer" id="contact">
+    <div class="container">
+        <h3>CampusConnect</h3>
+        <p>Your learning journey, all in one place.</p>
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#courses">Courses</a>
+            <a href="#announcements">Announcements</a>
+            <a href="#profile">Profile</a>
+        </div>
+        <hr>
+        <p class="copyright">
+            © 2026 CampusConnect Student Portal. All Rights Reserved.
+        </p>
+    </div>
+</footer>
+
+</body>
+</html>
