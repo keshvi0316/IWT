@@ -1,0 +1,886 @@
+/* =========================
+   GLOBAL STYLING
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #080d1a;
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+:root {
+    --cyan: #00e5ff;
+    --purple: #9b5cff;
+    --dark: #080d1a;
+    --light: #aab4ca;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+    min-height: 85px;
+    padding: 20px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: #0b1223;
+    border-bottom: 1px solid #1b2942;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.logo span,
+footer h2 span {
+    color: var(--cyan);
+}
+
+.navbar {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #c3cee0;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.navbar a:hover {
+    color: var(--cyan);
+    transform: translateY(-3px);
+}
+
+.nav-button {
+    color: var(--cyan);
+    border: 1px solid var(--cyan);
+    padding: 11px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.4s;
+}
+
+.nav-button:hover {
+    color: #080d1a;
+    background: var(--cyan);
+    box-shadow: 0 0 20px var(--cyan);
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    min-height: 650px;
+    padding: 80px 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    background:
+        radial-gradient(
+            circle at 80% 50%,
+            #172b55 0%,
+            #080d1a 55%
+        );
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.top-label {
+    color: var(--cyan);
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(55px, 7vw, 90px);
+    line-height: 1.05;
+    font-weight: 900;
+    letter-spacing: -4px;
+}
+
+.hero h1 span {
+    color: var(--purple);
+    text-shadow: 0 0 25px #9b5cff;
+}
+
+.hero-description {
+    max-width: 480px;
+    color: var(--light);
+    font-size: 16px;
+    line-height: 1.9;
+    margin: 25px 0 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.primary-button,
+.secondary-button {
+    display: inline-block;
+    padding: 15px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: all 0.4s ease;
+    font-weight: bold;
+}
+
+.primary-button {
+    color: #080d1a;
+    background: var(--cyan);
+}
+
+.primary-button:hover {
+    transform: translateY(-6px) scale(1.05);
+    box-shadow: 0 0 25px var(--cyan);
+}
+
+.secondary-button {
+    color: white;
+    border: 1px solid #68748d;
+}
+
+.secondary-button:hover {
+    background: var(--purple);
+    border-color: var(--purple);
+    transform: translateY(-6px);
+}
+
+
+/* =========================
+   HERO ANIMATION ART
+========================= */
+
+.hero-visual {
+    position: relative;
+    width: 400px;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.glowing-circle {
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    background: linear-gradient(
+        135deg,
+        var(--cyan),
+        var(--purple)
+    );
+
+    filter: blur(2px);
+    box-shadow:
+        0 0 40px var(--cyan),
+        0 0 90px var(--purple);
+
+    animation: pulseGlow 3s ease-in-out infinite alternate;
+}
+
+.orbit {
+    position: absolute;
+    border: 2px solid rgba(0, 229, 255, 0.5);
+    border-radius: 50%;
+}
+
+.orbit-one {
+    width: 320px;
+    height: 150px;
+    transform: rotate(35deg);
+    animation: orbitOne 8s linear infinite;
+}
+
+.orbit-two {
+    width: 320px;
+    height: 150px;
+    transform: rotate(-35deg);
+    animation: orbitTwo 8s linear infinite;
+}
+
+.floating-box {
+    position: relative;
+    z-index: 2;
+    width: 230px;
+    padding: 30px;
+    background: rgba(10, 20, 40, 0.85);
+    border: 1px solid var(--cyan);
+    box-shadow: 0 0 25px rgba(0, 229, 255, 0.25);
+    transform: rotate(-5deg);
+    animation: floatBox 4s ease-in-out infinite;
+}
+
+.floating-box span {
+    color: var(--cyan);
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.floating-box h2 {
+    font-size: 36px;
+    line-height: 1.1;
+    margin: 30px 0 15px;
+}
+
+.floating-box p {
+    color: var(--light);
+    font-size: 12px;
+}
+
+.small-circle {
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    background: var(--purple);
+    border-radius: 50%;
+    right: 25px;
+    top: 50px;
+    box-shadow: 0 0 25px var(--purple);
+    animation: bounce 2s ease-in-out infinite;
+}
+
+
+/* =========================
+   SECTION HEADINGS
+========================= */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-heading p {
+    color: var(--cyan);
+    font-size: 12px;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+.section-heading h2 {
+    font-size: clamp(32px, 5vw, 48px);
+    margin: 15px 0;
+}
+
+.section-heading span {
+    color: var(--light);
+    font-size: 14px;
+}
+
+
+/* =========================
+   ANIMATION SHOWCASE
+========================= */
+
+.animations {
+    padding: 100px 8%;
+    background: #0d1528;
+}
+
+.animation-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.animation-card {
+    padding: 20px;
+    background: #131f35;
+    border: 1px solid #273958;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.4s ease;
+}
+
+.animation-card:hover {
+    transform: translateY(-12px);
+    border-color: var(--cyan);
+    box-shadow: 0 15px 35px rgba(0, 229, 255, 0.12);
+}
+
+.animation-image {
+    height: 210px;
+    overflow: hidden;
+    border-radius: 8px;
+    margin-bottom: 22px;
+}
+
+.animation-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.7s ease;
+}
+
+
+/* ROTATION TRANSFORM */
+
+.rotate-image:hover img {
+    transform: rotate(5deg) scale(1.2);
+}
+
+
+/* SCALE TRANSFORM */
+
+.scale-image:hover img {
+    transform: scale(1.25);
+}
+
+
+/* TRANSLATE TRANSFORM */
+
+.slide-image:hover img {
+    transform: translateX(15px) scale(1.1);
+}
+
+.animation-card h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.animation-card p {
+    color: var(--light);
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.effect-label {
+    display: inline-block;
+    margin-top: 20px;
+    color: var(--cyan);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+
+/* =========================
+   KEYFRAME SHOWCASE
+========================= */
+
+.keyframes {
+    padding: 100px 8%;
+    background: #080d1a;
+}
+
+.keyframe-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.keyframe-box {
+    min-height: 260px;
+    padding: 35px 20px;
+    text-align: center;
+    background: #111d33;
+    border-radius: 10px;
+    border: 1px solid #253655;
+    transition: 0.3s;
+}
+
+.keyframe-box:hover {
+    border-color: var(--purple);
+    transform: scale(1.04);
+}
+
+.keyframe-box h3 {
+    margin-top: 35px;
+    font-size: 19px;
+}
+
+.keyframe-box p {
+    color: var(--light);
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+
+/* BOUNCING BALL */
+
+.bounce-ball {
+    width: 55px;
+    height: 55px;
+    margin: 0 auto;
+    border-radius: 50%;
+    background: linear-gradient(
+        135deg,
+        var(--cyan),
+        #087cff
+    );
+
+    box-shadow: 0 0 25px var(--cyan);
+
+    animation: bounce 1.5s ease-in-out infinite;
+}
+
+
+/* ROTATING STAR */
+
+.rotating-star {
+    font-size: 65px;
+    color: var(--purple);
+    text-shadow: 0 0 25px var(--purple);
+    animation: rotateStar 5s linear infinite;
+}
+
+
+/* PULSE CIRCLE */
+
+.pulse-circle {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto;
+    border-radius: 50%;
+    background: var(--purple);
+    box-shadow: 0 0 25px var(--purple);
+    animation: pulse 2s ease-in-out infinite;
+}
+
+
+/* =========================
+   IMAGE GALLERY
+========================= */
+
+.gallery {
+    padding: 100px 8%;
+    background: #0d1528;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.gallery-item {
+    height: 300px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+    cursor: pointer;
+    background: #18243a;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.8s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.15) rotate(2deg);
+    filter: brightness(0.5);
+}
+
+.gallery-caption {
+    position: absolute;
+    left: 30px;
+    bottom: 25px;
+    z-index: 2;
+    opacity: 0;
+    transform: translateY(25px);
+    transition: all 0.5s ease;
+}
+
+.gallery-item:hover .gallery-caption {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.gallery-caption h3 {
+    font-size: 28px;
+}
+
+.gallery-caption p {
+    color: #d5deed;
+    margin-top: 5px;
+}
+
+
+/* =========================
+   CALL TO ACTION
+========================= */
+
+.cta {
+    padding: 100px 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    background:
+        linear-gradient(120deg, #17274b, #0c1428);
+    overflow: hidden;
+}
+
+.cta-content {
+    max-width: 650px;
+}
+
+.cta-content > p:first-child {
+    color: var(--cyan);
+    font-size: 12px;
+    letter-spacing: 4px;
+}
+
+.cta h2 {
+    font-size: clamp(40px, 6vw, 65px);
+    margin: 25px 0;
+}
+
+.cta h2 span {
+    color: var(--purple);
+}
+
+.cta-content > p:not(:first-child) {
+    color: var(--light);
+    line-height: 1.8;
+}
+
+.cta-button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 30px;
+    color: #080d1a;
+    background: var(--cyan);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.4s;
+}
+
+.cta-button:hover {
+    transform: skew(-8deg) scale(1.08);
+    box-shadow: 0 0 30px var(--cyan);
+}
+
+.cta-decoration {
+    font-size: 180px;
+    color: rgba(155, 92, 255, 0.4);
+    animation: rotateStar 12s linear infinite;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    padding: 55px 8%;
+    text-align: center;
+    background: #060a14;
+}
+
+footer h2 {
+    font-size: 30px;
+}
+
+footer > p {
+    color: var(--light);
+    margin-top: 10px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin: 30px 0;
+}
+
+.footer-links a {
+    color: #c3cee0;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: var(--cyan);
+    transform: scale(1.15);
+}
+
+.copyright {
+    border-top: 1px solid #1c2940;
+    padding-top: 25px;
+    font-size: 12px;
+}
+
+
+/* =========================
+   KEYFRAME ANIMATIONS
+========================= */
+
+@keyframes bounce {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-35px);
+    }
+
+}
+
+@keyframes rotateStar {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+@keyframes pulse {
+
+    0%, 100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    50% {
+        transform: scale(1.4);
+        opacity: 0.5;
+    }
+
+}
+
+@keyframes pulseGlow {
+
+    from {
+        transform: scale(0.9);
+        opacity: 0.7;
+    }
+
+    to {
+        transform: scale(1.1);
+        opacity: 1;
+    }
+
+}
+
+@keyframes floatBox {
+
+    0%, 100% {
+        transform: translateY(0) rotate(-5deg);
+    }
+
+    50% {
+        transform: translateY(-18px) rotate(5deg);
+    }
+
+}
+
+@keyframes orbitOne {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+@keyframes orbitTwo {
+
+    from {
+        transform: rotate(360deg);
+    }
+
+    to {
+        transform: rotate(0deg);
+    }
+
+}
+
+
+/* =========================
+   TABLET RESPONSIVENESS
+========================= */
+
+@media screen and (max-width: 950px) {
+
+    .hero {
+        padding: 70px 6%;
+    }
+
+    .hero-visual {
+        width: 320px;
+        height: 350px;
+    }
+
+    .animation-container,
+    .keyframe-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .animation-card:last-child,
+    .keyframe-box:last-child {
+        grid-column: 1 / -1;
+    }
+
+}
+
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media screen and (max-width: 700px) {
+
+    .header {
+        flex-direction: column;
+        padding: 25px 5%;
+    }
+
+    .navbar {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 65px 6%;
+    }
+
+    .hero h1 {
+        font-size: 58px;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        margin-top: 25px;
+    }
+
+    .animation-container,
+    .keyframe-container,
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .animation-card:last-child,
+    .keyframe-box:last-child {
+        grid-column: auto;
+    }
+
+    .gallery-item {
+        height: 260px;
+    }
+
+    .cta {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cta-decoration {
+        font-size: 100px;
+    }
+
+}
+
+
+/* =========================
+   SMALL MOBILE DEVICES
+========================= */
+
+@media screen and (max-width: 420px) {
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .navbar {
+        gap: 12px;
+    }
+
+    .navbar a {
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .hero-visual {
+        width: 280px;
+        height: 300px;
+    }
+
+    .glowing-circle {
+        width: 170px;
+        height: 170px;
+    }
+
+    .orbit-one,
+    .orbit-two {
+        width: 260px;
+        height: 120px;
+    }
+
+    .floating-box {
+        width: 190px;
+        padding: 22px;
+    }
+
+    .floating-box h2 {
+        font-size: 30px;
+    }
+
+    .section-heading h2 {
+        font-size: 32px;
+    }
+
+    .animations,
+    .keyframes,
+    .gallery {
+        padding: 70px 6%;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+}
